@@ -8,7 +8,7 @@ En total, se crearon 7 escenarios en Cypress para la edición de perfiles y la c
 
 ![image](https://github.com/tpambor/MISW4103-Final/assets/1694425/90840b69-a3b5-4243-8c56-0c61b258e9ff)
 
-Durante este proceso, se identificaron y documentaron varios hallazgos significativos relacionados con los límites de los campos de nuestra aplicación. Estos hallazgos fueron registrados como problemas (issues) en nuestro sistema de seguimiento, lo que nos permitirá abordarlos y solucionarlos de manera eficiente en las próximas etapas del desarrollo, se identificaron y reportaron 3 defectos en el sistema, que se registraron como los [Issues](https://github.com/tpambor/MISW4103-GenDatos/issues) 50, 51 y 52.
+Durante este proceso, se identificaron y documentaron varios hallazgos significativos relacionados con los límites de los campos de nuestra aplicación. Estos hallazgos fueron registrados como problemas (issues) en nuestro sistema de seguimiento, lo que nos permitirá abordarlos y solucionarlos de manera eficiente en las próximas etapas del desarrollo, se identificaron y reportaron 3 defectos en el sistema, que se registraron como los [Issues](https://github.com/tpambor/MISW4103-Final/issuess) 50, 51 y 52.
 
 El enfoque en la identificación de límites nos permitirá fortalecer nuestro sistema, garantizando que pueda manejar adecuadamente los datos y las operaciones dentro de los rangos previstos. Esto nos ayudará a prevenir posibles errores, comportamientos inesperados y vulnerabilidades de seguridad que podrían afectar la experiencia de nuestros usuarios.
 
