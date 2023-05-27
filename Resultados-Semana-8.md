@@ -1,6 +1,6 @@
 ## Resultados Semana 8
 
-Durante la octava semana de nuestro proyecto, se llevó a cabo una estrategia integral para mejorar la calidad y confiabilidad de nuestro sistema. Para ello, se implementaron análisis estáticos y pruebas de frontera utilizando datos pseudoaleatorios generados con la popular librería Faker.js.
+Durante la octava semana de nuestro proyecto, se llevó a cabo una estrategia integral para mejorar la calidad y confiabilidad de nuestro sistema. Para ello, se implementaron análisis estáticos y pruebas de frontera utilizando datos pseudoaleatorios generados con la librería Faker.js.
 
 Estas pruebas nos permitieron evaluar exhaustivamente los límites y las capacidades de nuestro sistema, simulando diversas situaciones y escenarios que podrían presentarse en un entorno real. Al utilizar datos pseudoaleatorios generados por Faker.js, pudimos generar una amplia variedad de casos de prueba, asegurándonos de que nuestro sistema esté preparado para manejar diferentes situaciones de manera adecuada.
 
