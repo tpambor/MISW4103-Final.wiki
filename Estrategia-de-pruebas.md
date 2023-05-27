@@ -17,40 +17,30 @@ Esta estrategia tiene en cuenta la disponibilidad de varios ingenieros automatiz
 
 ## Presupuesto
 
-<html>
-<body>
-<!--StartFragment-->
+La estrategia está contemplada para 8 semanas, del 23 de mayo al 14 de julio. Los recursos y sus valores son:
 
-Recursos Humanos
---
-  | Cantidad | Horas dedicadas por unidad | Valor Hora | Valor Total
-Ingeniero automatizador senior | 4 | 64 | US$8.54 | US$2186.24
-Recursos Computacionales
-Amazon AWS r6g.xlarge | 1 | 400 | US$0.2016 | US$80,64
-Amazon AWS a1.2xlarge | 1 | 40 | US$0.2040 | US$8.16
-API de Mockaroo | 1 | - | US$60.00 | US$60.00
- 
-TOTAL | US$ 2335.04
+| Tipo de recurso | Cantidad | Horas dedicadas por unidad | Valor hora | Valor total |
+| Ingeniero automatizador senior | 4 | 64 | US$8.54 | US$2186.24 |
+| Amazon AWS r6g.xlarge | 1 | 400 | US$0.2016 | US$80,64 |
+| Amazon AWS a1.2xlarge | 1 | 40 | US$0.2040 | US$8.16 |
+| API de Mockaroo | 1 | - | US$60.00 | US$60.00 |
 
-<!--EndFragment-->
-</body>
-</html>
-
+El valor total es: US$ 2335.04
 
 ## TNT (Técnicas, Niveles y Tipos) de pruebas
 
 <html>
 <body>
-<!--StartFragment--><a class="CID5a44f3ff-47a1-40a1-8e87-7e9f98ada41d" data-sessionid="733bd306-d151-e5d5-339b-e7b0e4ca7897" data-shapeids="7" data-slideid="" style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"> </a><div style="color: rgb(0, 0, 0); font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">
+<!--StartFragment-->
 
 Nivel​ | Tipo​ | Técnica​ | Objetivos​
 -- | -- | -- | --
 Unidad​ | Pruebas estáticas.​ | Análisis estático de código con por lo menos dos analizadores (automatizado).​ | OBJ-2 y OBJ-4​
 Integración​ | Pruebas funcionales de caja negra basadas en escenarios (positivos y negativos).​ | API de automatización, usando un framework como Cypress con mocks o stubs.​ | OBJ-1 y OBJ-4​
-Sistema​ | End-to-End (funcionales de caja negra basadas en escenarios)​De reconocimiento​Validación de datos (basadas en experiencia y frontera).​ | Para las pruebas End-to-End se usará API de automatización.​Para las pruebas de reconocimiento se usarán librerías para pruebas aleatorias y sistemáticas.​Para la generación de datos se usarán estrategias a-priori, pseudo-aleatoria y aleatoria.​ | OBJ-1, ​OBJ-2 y OBJ-4​
-Aceptación​ | Pruebas exploratorias y pruebas de regresión visual ​ | Las pruebas exploratorias se realizarán de forma manual.  Las pruebas de regresión usarán API de automatización. ​ | OBJ-1 y OBJ-3​
+Sistema​ | End-to-End (funcionales de caja negra basadas en escenarios)​De reconocimiento​Validación de datos (basadas en experiencia y frontera).​ | Para las pruebas End-to-End se usará API de automatización.​Para las pruebas de reconocimiento se usarán librerías para pruebas aleatorias y sistemáticas.​Para la generación de datos se usarán estrategias a-priori, pseudo-aleatoria y aleatoria.​ | OBJ-1, ​OBJ-2 y OBJ-4​
+Aceptación​ | Pruebas exploratorias y pruebas de regresión visual ​ | Las pruebas exploratorias se realizarán de forma manual.  Las pruebas de regresión usarán API de automatización. ​ | OBJ-1 y OBJ-3​ |
 
-</div><!--EndFragment-->
+<!--EndFragment-->
 </body>
 </html>
 
