@@ -1,8 +1,12 @@
 ## Resultados Semana 8
 
-Durante la octava semana de nuestro proyecto, se llevó a cabo una estrategia integral para mejorar la calidad y confiabilidad de nuestro sistema. Para ello, se implementaron análisis estáticos y pruebas de frontera utilizando datos pseudoaleatorios generados con la librería Faker.js.
+Durante la octava semana de nuestro proyecto, implementamos una estrategia integral para mejorar la calidad y confiabilidad de nuestro sistema. Para ello, se implementaron análisis estáticos y pruebas de frontera utilizando datos pseudoaleatorios generados con la librería Faker.js.
 
-Estas pruebas nos permitieron evaluar exhaustivamente los límites y las capacidades de nuestro sistema, simulando diversas situaciones y escenarios que podrían presentarse en un entorno real. Al utilizar datos pseudoaleatorios generados por Faker.js, pudimos generar una amplia variedad de casos de prueba, asegurándonos de que nuestro sistema esté preparado para manejar diferentes situaciones de manera adecuada.
+El análisis estático nos ayudó a identificar posibles vulnerabilidades y defectos en el código fuente de nuestra aplicación. Mediante la revisión minuciosa de nuestro código, pudimos detectar y corregir errores potenciales antes de que se manifestaran como problemas reales durante la ejecución.
+
+Por otro lado, las pruebas de frontera nos permitieron evaluar los límites y capacidades de nuestro sistema. Utilizando datos generados pseudoaleatoriamente con Faker.js, pudimos explorar los extremos de nuestros campos y funciones, comprobando cómo nuestro sistema respondía ante valores límite y situaciones inusuales. Esto nos permitió identificar posibles errores de validación, desbordamientos o comportamientos inesperados en nuestro sistema, sin la necesidad de utilizar datos reales sensibles.
+
+Esta estrategia integral nos brindó una visión holística de la calidad de nuestro sistema, ayudándonos a detectar y corregir defectos antes de que llegaran a los usuarios finales. En resumen, esta estrategia de análisis estáticos y pruebas de frontera, respaldada por la generación de datos pseudoaleatorios con Faker.js, nos permitió mejorar la calidad y confiabilidad de nuestro sistema. Continuaremos implementando este enfoque en futuras iteraciones del desarrollo, asegurándonos de brindar a nuestros usuarios una experiencia excepcional y libre de problemas.
 
 En total, se crearon 7 escenarios en Cypress para la edición de perfiles y la creación de etiquetas.
 
