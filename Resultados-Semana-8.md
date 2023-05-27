@@ -2,6 +2,8 @@
 
 Durante la octava semana de nuestro proyecto, se llevó a cabo una estrategia integral para mejorar la calidad y confiabilidad de nuestro sistema. Para ello, se implementaron análisis estáticos y pruebas de frontera utilizando datos pseudoaleatorios generados con la popular librería Faker.js.
 
+Estas pruebas nos permitieron evaluar exhaustivamente los límites y las capacidades de nuestro sistema, simulando diversas situaciones y escenarios que podrían presentarse en un entorno real. Al utilizar datos pseudoaleatorios generados por Faker.js, pudimos generar una amplia variedad de casos de prueba, asegurándonos de que nuestro sistema esté preparado para manejar diferentes situaciones de manera adecuada.
+
 En total, se crearon 7 escenarios en Cypress para la edición de perfiles y la creación de etiquetas.
 
 ![image](https://github.com/tpambor/MISW4103-Final/assets/1694425/90840b69-a3b5-4243-8c56-0c61b258e9ff)
