@@ -5,6 +5,7 @@ Encontramos las siguientes ventajas y desventajas al hacer uso de esta librería
 * Ofrece una amplia gama de tipos de datos y opciones de generación, lo que permite simular diferentes situaciones y escenarios de manera efectiva.​
 * Al ser una biblioteca de código abierto, Faker cuenta con una comunidad activa de desarrollo y soporte, lo que garantiza actualizaciones y mejoras constantes.​
 * Es fácil de usar e integrar en aplicaciones existentes, ya que está disponible en varios lenguajes de programación populares.
+* Es una biblioteca de código abierto y gratuita, por lo que no implica costos adicionales en términos de licencias o suscripciones.
 
 ## Contras:
 
