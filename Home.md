@@ -7,3 +7,4 @@
 * [Pros Contras Resemble JS](https://github.com/tpambor/MISW4103-Final/wiki/Pros-Contras-Resemble-JS)
 * [Pros y Contras BackStop JS](https://github.com/tpambor/MISW4103-Final/wiki/Pros-Contras-BackStop-JS)
 * [Pros y Contras Mockaroo](https://github.com/tpambor/MISW4103-Final/wiki/Pros-Contras-Mockaroo)
+* [Pros y Contras Faker](https://github.com/tpambor/MISW4103-Final/wiki/Pros-y-Contras-Faker)
