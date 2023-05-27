@@ -1,6 +1,6 @@
 # Resumen de la estrategia de pruebas. 
 
-La estrategia completa, usando el formato dado en el curso, se puede encontrar en: 
+La estrategia completa, usando el formato dado en el curso, se puede encontrar en: [ESTRATEGIA DE PRUEBAS](https://github.com/tpambor/MISW4103-Final/blob/main/Estrategia/estrategia-grupo3.pdf)
 
 
 ## Objetivos
