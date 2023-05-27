@@ -7,3 +7,7 @@ Por otro lado, las pruebas de frontera nos permitieron evaluar los límites y ca
 Esta estrategia integral nos brindó una visión holística de la calidad de nuestro sistema, ayudándonos a detectar y corregir defectos antes de que llegaran a los usuarios finales. Al utilizar datos pseudoaleatorios generados con Faker.js, pudimos obtener una amplia variedad de casos de prueba sin la necesidad de utilizar datos reales sensibles.
 
 En resumen, esta estrategia integral de análisis estáticos y pruebas de frontera, respaldada por la generación de datos pseudoaleatorios con Faker.js, nos permitió mejorar la calidad y confiabilidad de nuestro sistema. Continuaremos implementando este enfoque en futuras iteraciones del desarrollo, asegurándonos de brindar a nuestros usuarios una experiencia excepcional y libre de problemas.
+
+
+
+https://uniandes-my.sharepoint.com/:w:/r/personal/l_carrillog_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7B1664824A-F068-4A24-8EFF-6739DFD4AF75%7D&file=estrategia-pruebas.docx&action=default&mobileredirect=true 
