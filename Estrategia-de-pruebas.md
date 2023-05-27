@@ -1,4 +1,4 @@
-##Objetivos
+**Objetivos**
 
 Esta estrategia tiene en cuenta la disponibilidad de varios ingenieros automatizadores durante ocho semanas, al igual que la posibilidad de usar tiempo de máquina y algunos recursos adicionales (como API para generación de datos), de manera que se puedan realizar varios tipos de pruebas. Los objetivos son: 
 
