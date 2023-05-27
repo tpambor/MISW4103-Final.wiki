@@ -1,13 +1,22 @@
 ## Resultados Semana 8
 
-Esta semana como estrategia se realizó análisis estático y pruebas de frontera con datos pseudo  datos aleatorios generados con la librería Faker.js. 
+Durante la octava semana de nuestro proyecto, se llevó a cabo una estrategia integral para mejorar la calidad y confiabilidad de nuestro sistema. Para ello, se implementaron análisis estáticos y pruebas de frontera utilizando datos pseudoaleatorios generados con la popular librería Faker.js.
 
-En total se obtuvieron 7 escenarios en Cypress para editar perfil y crear tag. 
+En total, se crearon 7 escenarios en Cypress para la edición de perfiles y la creación de etiquetas.
 
 ![image](https://github.com/tpambor/MISW4103-Final/assets/1694425/90840b69-a3b5-4243-8c56-0c61b258e9ff)
 
-Con estas pruebas se identificaron 3 defectos, reportados en [Issues](https://github.com/tpambor/MISW4103-GenDatos/issues), 50, 51 y 52.
+Durante este proceso, se identificaron y documentaron varios hallazgos significativos relacionados con los límites de los campos de nuestra aplicación. Estos hallazgos fueron registrados como problemas (issues) en nuestro sistema de seguimiento, lo que nos permitirá abordarlos y solucionarlos de manera eficiente en las próximas etapas del desarrollo, se identificaron y reportaron 3 defectos en el sistema, que se registraron como los [Issues](https://github.com/tpambor/MISW4103-GenDatos/issues) 50, 51 y 52.
 
-en los cuales se evidencia que el limite superior en campos como contraseña, confirmar contraseña, tag 
+El enfoque en la identificación de límites nos permitirá fortalecer nuestro sistema, garantizando que pueda manejar adecuadamente los datos y las operaciones dentro de los rangos previstos. Esto nos ayudará a prevenir posibles errores, comportamientos inesperados y vulnerabilidades de seguridad que podrían afectar la experiencia de nuestros usuarios.
+
+Estos problemas destacaron el límite superior en campos como contraseña, confirmación de contraseña y Tags.
 
 ![image](https://github.com/tpambor/MISW4103-Final/assets/1694425/6dccd837-e9c1-4863-8f16-e78151705bcd)
+
+El objetivo principal de estas pruebas fue garantizar que los límites establecidos en dichos campos fueran manejados correctamente por la aplicación, evitando así posibles errores o comportamientos inesperados que podrían afectar la experiencia del usuario.
+
+Como resultado de estas pruebas, el equipo identificó los límites de los campos y los reportó como hallazgos en forma de problemas (issues) en el sistema. Estos problemas serán abordados y resueltos en futuras iteraciones del desarrollo.
+
+El equipo está comprometido en mejorar continuamente el sistema, trabajando en la resolución de estos problemas y en la implementación de mejoras generales. El objetivo final es brindar a los usuarios una experiencia confiable y sólida al interactuar con la aplicación, asegurándose de que los límites en los campos estén adecuadamente gestionados y proporcionando una plataforma segura y eficiente.
+
