@@ -1,21 +1,3 @@
-# Pruebas Automatizadas de Software
-
-**Equipo #3**
-
-Laura Alejandra Carrillo Guzmán​​
-
-Sandra Victoria Hurtado Gil​​
-
-Leidy Viviana Osorio Jimenez​​
-
-Tim Ulf Pambor​ 
-
-***
-
-## Resultados de esta semana
-
-FALTA
-
 ## Pros y Contras Herramientas
 
 * [Pros y Contras Monkey Crypress](https://github.com/tpambor/MISW4103-Final/wiki/Pros-Contras-Monkey-Cypress)
