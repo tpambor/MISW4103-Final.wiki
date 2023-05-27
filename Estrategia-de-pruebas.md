@@ -1,3 +1,5 @@
+Implementamos una estrategia integral que involucró la realización de análisis estáticos y pruebas de frontera. Estas pruebas se llevaron a cabo utilizando datos pseudoaleatorios generados con la ayuda de la librería Faker.js, lo que nos permitió simular escenarios variados y evaluar exhaustivamente el comportamiento de nuestro sistema en diferentes situaciones.
+
 El análisis estático nos ayudó a identificar posibles vulnerabilidades y defectos en el código fuente de nuestra aplicación. Mediante la revisión minuciosa de nuestro código, pudimos detectar y corregir errores potenciales antes de que se manifestaran como problemas reales durante la ejecución.
 
 Por otro lado, las pruebas de frontera nos permitieron evaluar los límites y capacidades de nuestro sistema. Utilizando datos generados pseudoaleatoriamente con Faker.js, pudimos explorar los extremos de nuestros campos y funciones, comprobando cómo nuestro sistema respondía ante valores límite y situaciones inusuales. Esto nos permitió identificar posibles errores de validación, desbordamientos o comportamientos inesperados en nuestro sistema.
