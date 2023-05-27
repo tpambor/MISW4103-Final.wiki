@@ -19,11 +19,11 @@ Esta estrategia tiene en cuenta la disponibilidad de varios ingenieros automatiz
 
 La estrategia está contemplada para 8 semanas, del 23 de mayo al 14 de julio. Los recursos y sus valores son:
 
-| Tipo de recurso | Cantidad | Horas dedicadas por unidad | Valor hora | Valor total |
-| Ingeniero automatizador senior | 4 | 64 | US$8.54 | US$2186.24 |
-| Amazon AWS r6g.xlarge | 1 | 400 | US$0.2016 | US$80,64 |
-| Amazon AWS a1.2xlarge | 1 | 40 | US$0.2040 | US$8.16 |
-| API de Mockaroo | 1 | - | US$60.00 | US$60.00 |
+Tipo de recurso | Cantidad | Horas dedicadas por unidad | Valor hora | Valor total 
+Ingeniero automatizador senior | 4 | 64 | US$8.54 | US$2186.24 
+Amazon AWS r6g.xlarge | 1 | 400 | US$0.2016 | US$80,64 
+Amazon AWS a1.2xlarge | 1 | 40 | US$0.2040 | US$8.16 
+API de Mockaroo | 1 | - | US$60.00 | US$60.00 
 
 El valor total es: US$ 2335.04
 
